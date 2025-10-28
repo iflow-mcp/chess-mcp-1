@@ -1,5 +1,5 @@
 [project]
-name = "chess_mcp"
+name = "iflow-mcp_chess_mcp"
 version = "0.1.0"
 description = "MCP server for Chess.com API integration"
 readme = "README.md"
